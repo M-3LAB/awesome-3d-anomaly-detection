@@ -14,7 +14,7 @@
   
 We discuss public datasets and related studies in detail 
 
-[*updated: v5.1 2026/10/19*]. 
+[*updated: 2026/11/9*]. 
 
 Welcome to read our paper and make comments. 
 
@@ -336,6 +336,7 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 8. **[2026]** Point Cloud Diffusion with Global and Local Reconstruction for Instance-Level 3D Anomaly Detection [[Arxiv]](https://arxiv.org/abs/2606.25740)
 9. **[2026]** DINOBANK: Improving 3D Anomaly Detection via DINOv2-guided Feature Bank [[ICIGP]](https://ieeexplore.ieee.org/abstract/document/11619694?casa_token=8LT2QpGgFDIAAAAA:Z1dPMvlXb8hD-XkP1e1jKbgRc-HmfLCfJVBHqeCGdeBI0zRI_3lGUGlE3zskbI8403skLXCWfRUJGA)
 10. **[2026]** MVFM-3DAD: Multi-view Flow Matching for 3D Anomaly Detection via Density Proxy Estimation [[ICIG2026]](https://arxiv.org/abs/2608.12148)
+11. **[2026]** MV-DGC: Multi-View Masked Inpainting and Deviation-Guided Geometric Consistency Perception for 3D Point cloud anomaly detection [[KBS]](https://www.sciencedirect.com/science/article/pii/S0950705126020113)
 
 ### 2.3 Zero-shot LLM Method
 1. **[2023]** Towards Generic Anomaly Detection and Understanding: Large-scale Visual-linguistic Model (GPT-4V) Takes the Lead [[Arxiv2023]](https://arxiv.org/abs/2311.02782)
