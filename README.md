@@ -14,7 +14,7 @@
   
 We discuss public datasets and related studies in detail 
 
-[*updated: 2026/11/9*]. 
+[*updated: 2026/11/10*]. 
 
 Welcome to read our paper and make comments. 
 
@@ -112,6 +112,8 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 
 ### ACM MM2026
 1. TC-MAF: Train-Calibrated Bounded Multi-Evidence Fusion for Multimodal Industrial Anomaly Detection [[ACM MM 2026]](https://arxiv.org/abs/2607.11170)
+2. ProtoSkip: Breaking the Identity Shortcut in 3D Point Cloud Anomaly Detection with Prototype-Purified Skip Connections [[ACM MM 2026]](https://dl.acm.org/doi/abs/10.1145/3767308.3836192) [[code]](https://github.com/tripmasterwang/Protoskip.git)
+3. SGD-Net: Bridging Semantics and Geometry in Teacher-Student Distillation for 3D Anomaly Detection [[ACM MM 2026]](https://dl.acm.org/doi/abs/10.1145/3767308.3836295) [[code]](https://github.com/hanlinhao156-ops/SGD-Net)
    
 ### ECCV2026
 1. CMDS-AD: Cross-Modal Dual-Stream Decoupling for Few-Shot Anomaly Detection [[ECCV 2026]](https://arxiv.org/abs/2606.20300)
