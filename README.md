@@ -208,7 +208,8 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 11. **[2026]** Cross-Modal Disagreement-Guided Reliability-Aware Scoring for RGB-3D Industrial Anomaly Detection [[Applied Sciences]](https://www.mdpi.com/2076-3417/16/11/5483)
 12. **[2026]** M2P-AD: Memory-to-Prototype Learning with Boundary-aware Score Refinement for 3D Anomaly Detection [[Arxiv]](https://arxiv.org/abs/2607.13499)
 13. **[2026]** CAFM: A Cross-Modal Local Alignment Fusion Method for RGB-3D Industrial Anomaly Detection [[RS]](https://www.researchsquare.com/article/rs-10461475/v1)
-14. **[2026]]* GBA-AD: Geometry-and Boundary-Aware Unsupervised Anomaly Detection for High-Resolution 3D Point Clouds [[Engineering Research Express]](https://iopscience.iop.org/article/10.1088/2631-8695/aeaac9/pdf)
+14. **[2026]** GBA-AD: Geometry-and Boundary-Aware Unsupervised Anomaly Detection for High-Resolution 3D Point Clouds [[Engineering Research Express]](https://iopscience.iop.org/article/10.1088/2631-8695/aeaac9/pdf)
+15. **[2026]** Geometry-Aware Depth Anomaly Detection and Adaptive Decision Modeling for Automated Robotic Quality Sorting [[RS]](https://www.researchsquare.com/article/rs-11703978/v1)
 
 #### 1.2.2 Feature-reconstruction Method
 
@@ -361,6 +362,7 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 18. **[2026]** Zero-Shot 3D Anomaly Detection Using Pre-Trained Models [[ICIP]](https://ieeexplore.ieee.org/abstract/document/11630452)
 19. **[2026]** PMAD: Prompt-Aligned Multimodal Zero-Shot Anomaly Detection [[SSRN]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7404513)
 20. **[2026]** AT3D-AD: Anomaly Type-Aware 3D Anomaly Detection via Hierarchical Point-Language Alignment [[Arxiv]](https://arxiv.org/pdf/2609.25930)
+21. **[2026]** AsymLoc: Asymmetric Point Supervision for Cross-Dataset Zero-Shot 3D Anomaly Localization [[Sensor]](https://www.mdpi.com/1424-8220/26/22/7109)
 
 ## Preprocessing: Anomalies Synthetic or UpSampling.
 1. **[2026]** Synthesis4AD: Synthetic Anomalies are All You Need for 3D Anomaly Detection [[Arxiv]](https://arxiv.org/abs/2604.04658) [[code]](https://github.com/hustCYQ/Synthesis4AD)
