@@ -14,7 +14,7 @@
   
 We discuss public datasets and related studies in detail 
 
-[*updated: 2026/11/23*]. 
+[*updated: 2026/11/26*]. 
 
 Welcome to read our paper and make comments. 
 
@@ -274,6 +274,7 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 4. **[2025]** UCA-3DAL: A Unified Contrastive Framework with Test-Time Adaptation for Robust 3D Anomaly Localization [[Arxiv]](https://www.researchgate.net/publication/398446535_A_Unified_Contrastive_Framework_with_Test-Time_Adaptation_for_Robust_3D_Anomaly_Localization) [[code]](https://github.com/M-3LAB/UCA-3DL)
 5. **[2026]** Two Steps Are All You Need: Efficient 3D Point Cloud Anomaly Detection with Consistency Models [[CVPR 2026 Workshop on Efficient Deep Learning for Computer Vision (ECV)]](https://arxiv.org/abs/2605.05372)
 6. **[2026]** Alignment-Aware 3D Point Cloud Anomaly Detection with Adversarial Normalizing Flows [[Mach. Learn. Knowl. Extr.]](https://www.mdpi.com/2504-4990/8/7/206)
+7. **[2026]** PCAD-Flow: Point Clouds Anomaly Detection via Normalizing Flow [[computer graphics forum]](https://onlinelibrary.wiley.com/doi/10.1111/cgf.70646)
 
 #### 2.1.3 Shape descriptor Method
 1. **[2023]** Shape-Guided Dual-Memory Learning for 3D Anomaly Detection [[ICML2023]](https://openreview.net/pdf?id=IkSGn9fcPz) [[code]](https://github.com/jayliu0313/Shape-Guided)
