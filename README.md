@@ -109,6 +109,7 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 ## Conference Summary
 ### NIPS 2026
 1. Towards Generalizable 3D Anomaly Detection via Relational Inconsistency Modeling [[NIPS2026]](https://arxiv.org/abs/2609.35059) [[code]](https://visualsciencelab-khu.github.io/GRIM_project/)
+2. FACETS: Cross-Granularity Vision--Language Modeling for 3D Anomaly Detection [[NIPS2026]](https://openreview.net/pdf?id=GU2KPq4O7s)
 
 ### ACM MM2026
 1. TC-MAF: Train-Calibrated Bounded Multi-Evidence Fusion for Multimodal Industrial Anomaly Detection [[ACM MM 2026]](https://arxiv.org/abs/2607.11170)
