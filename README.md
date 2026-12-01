@@ -14,7 +14,7 @@
   
 We discuss public datasets and related studies in detail 
 
-[*updated: 2026/11/29*]. 
+[*updated: 2026/12/1*]. 
 
 Welcome to read our paper and make comments. 
 
@@ -277,6 +277,7 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 5. **[2026]** Two Steps Are All You Need: Efficient 3D Point Cloud Anomaly Detection with Consistency Models [[CVPR 2026 Workshop on Efficient Deep Learning for Computer Vision (ECV)]](https://arxiv.org/abs/2605.05372)
 6. **[2026]** Alignment-Aware 3D Point Cloud Anomaly Detection with Adversarial Normalizing Flows [[Mach. Learn. Knowl. Extr.]](https://www.mdpi.com/2504-4990/8/7/206)
 7. **[2026]** PCAD-Flow: Point Clouds Anomaly Detection via Normalizing Flow [[computer graphics forum]](https://onlinelibrary.wiley.com/doi/10.1111/cgf.70646)
+8. **[2026]** Reg4AD: Learning to Interpret Registration Discrepancies for Multi-Category 3D Anomaly Detection [[Arxiv]](https://arxiv.org/abs/2611.37333)
 
 #### 2.1.3 Shape descriptor Method
 1. **[2023]** Shape-Guided Dual-Memory Learning for 3D Anomaly Detection [[ICML2023]](https://openreview.net/pdf?id=IkSGn9fcPz) [[code]](https://github.com/jayliu0313/Shape-Guided)
