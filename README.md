@@ -14,7 +14,7 @@
   
 We discuss public datasets and related studies in detail 
 
-[*updated: 2026/12/1*]. 
+[*updated: 2026/12/7*]. 
 
 Welcome to read our paper and make comments. 
 
@@ -211,6 +211,7 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 13. **[2026]** CAFM: A Cross-Modal Local Alignment Fusion Method for RGB-3D Industrial Anomaly Detection [[RS]](https://www.researchsquare.com/article/rs-10461475/v1)
 14. **[2026]** GBA-AD: Geometry-and Boundary-Aware Unsupervised Anomaly Detection for High-Resolution 3D Point Clouds [[Engineering Research Express]](https://iopscience.iop.org/article/10.1088/2631-8695/aeaac9/pdf)
 15. **[2026]** Geometry-Aware Depth Anomaly Detection and Adaptive Decision Modeling for Automated Robotic Quality Sorting [[RS]](https://www.researchsquare.com/article/rs-11703978/v1)
+16. **[2026]** Rethinking Few-Shot Multimodal 3D Anomaly Detection: Physical SO(2) Reference Coverage and Local Tangent Modeling [[Arxiv]](https://arxiv.org/pdf/2612.04157)
 
 #### 1.2.2 Feature-reconstruction Method
 
