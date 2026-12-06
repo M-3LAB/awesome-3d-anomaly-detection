@@ -373,6 +373,7 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 2. **[2026]** Anomaly Factory 3D: A Modular Framework for Diverse Pseudo-Anomaly Synthesis in Unsupervised 3D Anomaly Detection [[ECCV 2026]](https://arxiv.org/abs/2606.29181) [[code]](https://github.com/vpc-ccg/AF3AD)
 3. **[2026]** Irregularity-Aware 3D Anomaly Detection for Product Quality Control [[TASE]](https://ieeexplore.ieee.org/abstract/document/11670526)
 4. **[2026]** PC2-AD: Point Cloud Upsampling to Safeguard 3D Anomaly Detection with Resolution-constrained Edge Devices [[Arxiv]](https://arxiv.org/abs/2609.14722) [[code]](https://github.com/gyutong406-commits/PC2-AD)
+5. **[2026]** A Label-Free Rule for Choosing Between Fixed, Shaped, and Adaptive Pseudo-Anomaly Sampling in 3D Anomaly Detection [[Arxiv]](https://arxiv.org/abs/2612.02950)
 
 
 ## 3. Pose-agnostic 3D Anomaly Detection
