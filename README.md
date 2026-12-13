@@ -14,7 +14,7 @@
   
 We discuss public datasets and related studies in detail 
 
-[*updated: 2026/12/7*]. 
+[*updated: 2026/12/13*]. 
 
 Welcome to read our paper and make comments. 
 
@@ -296,6 +296,7 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 13. **[2026]** Hierarchical Point-Patch Fusion with Adaptive Patch Codebook for 3D Shape Anomaly Detection [[CVPR 2026]](https://arxiv.org/abs/2604.03972) [[code]](https://github.com/alexandor91/Shape-Anomaly-Codebook)
 14. **[2026]** 3D industrial anomaly detection via local-global collaboration [[Measurement Science and Technology]](https://iopscience.iop.org/article/10.1088/1361-6501/ae83d9/meta)
 15. **[2026]** SMISMP: Stable Scoring for Few-Shot 3D Anomaly Detection via Stochastic Metric Modeling [[ICIC2026]](https://dl.acm.org/doi/abs/10.1007/978-981-92-3510-0_40)
+16. **[2026]** Reflect for Free: Symmetry for Training-Free Point Cloud 3D Anomaly Detection [[ACCV2026]](https://openaccess.thecvf.com/content/ACCV2026/html/Wu_Reflect_for_Free_Symmetry_for_Training-Free_Point_Cloud_3D_Anomaly_ACCV_2026_paper.html)
 
 
 #### 2.1.4 Mamba-based Method
@@ -368,6 +369,7 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 19. **[2026]** PMAD: Prompt-Aligned Multimodal Zero-Shot Anomaly Detection [[SSRN]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7404513)
 20. **[2026]** AT3D-AD: Anomaly Type-Aware 3D Anomaly Detection via Hierarchical Point-Language Alignment [[Arxiv]](https://arxiv.org/pdf/2609.25930)
 21. **[2026]** AsymLoc: Asymmetric Point Supervision for Cross-Dataset Zero-Shot 3D Anomaly Localization [[Sensor]](https://www.mdpi.com/1424-8220/26/22/7109)
+22. **[2026]** PLM-AD: Point-language model driven multi-class 3D anomaly detection [[KBS]](https://www.sciencedirect.com/science/article/pii/S0950705126022021)
 
 ## Preprocessing: Anomalies Synthetic or UpSampling.
 1. **[2026]** Synthesis4AD: Synthetic Anomalies are All You Need for 3D Anomaly Detection [[Arxiv]](https://arxiv.org/abs/2604.04658) [[code]](https://github.com/hustCYQ/Synthesis4AD)
