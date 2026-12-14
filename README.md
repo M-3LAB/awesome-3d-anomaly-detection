@@ -444,12 +444,11 @@ We further recommend the following works: **G²SF: Geometry-Guided Score Fusion 
 If you find our paper and repository useful, please cite our paper☺️.
 
 ```
-@article{liang20253dadsurvey,
-  title={3D Anomaly Detection: A Survey},
-  author={Liang, Hanzhe and Guo, Bingyang and Shen, Weiming and Lyu, Jiayi and Gao, Can and Xie Guoyang  and Cao, Yunkang and Wang, Jinbao and Yu, Ruiyun and Shen, Linlin and Li, Pan},
-  journal={arXiv preprint},
-  doi={10.13140/RG.2.2.21218.39361},
-  year={2025}
+@article{liang20253dad,
+  title   = {{3D} Anomaly Detection: Approaches, Benchmark, Challenges, and Prospects for Intelligent Manufacturing},
+  author  = {Liang, Hanzhe and Guo, Bingyang and Gao, Can and Lyu, Jiayi and Cao, Yunkang and Xie, Guoyang and Wang, Jinbao and Yu, Ruiyun and Shen, Linlin and Li, Pan and Shen, Weiming},
+  journal = {Journal of Intelligent Manufacturing},
+  year    = {2027}
 }
 ```
 
