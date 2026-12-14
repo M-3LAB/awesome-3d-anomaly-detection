@@ -23,7 +23,7 @@ We warmly welcome any new work that we may have overlooked.
 ⭐⭐⭐ We have made a preprint of a review available on ResearchGate, which will be updated regularly.
 
 
-[3D Anomaly Detection: Approaches, Benchmark, Challenges, and Prospects for Intelligent Manufacturing](https://www.researchsquare.com/article/rs-11314110/v1) [*updated: v4.4 2026/10/12*]
+🎉 [3D Anomaly Detection: Approaches, Benchmark, Challenges, and Prospects for Intelligent Manufacturing](https://www.researchsquare.com/article/rs-11314110/v1) was accepted by JIMS!
 
 
 </div>
